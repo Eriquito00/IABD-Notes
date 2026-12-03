@@ -275,7 +275,17 @@
     "chrome",
     "Cloud",
     "nula",
-    "IaaS"
+    "IaaS",
+    "EBS",
+    "enco",
+    "NFS",
+    "Scaling",
+    "Beanstalk",
+    "Elastic",
+    "IIS",
+    "ECR",
+    "EKS",
+    "EKS"
   ],
   "promptDelete": false,
   "propertiesInDocument": "hidden"

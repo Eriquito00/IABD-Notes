@@ -1,4 +1,7 @@
 # Cloud
+
+[AWS](AWS/AWS.md)
+
 Perquè si utilitzar el Cloud:
 - Rapidesa
 - Inversió inicial barata o nula
